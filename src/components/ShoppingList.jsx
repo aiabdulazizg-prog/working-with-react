@@ -1,4 +1,4 @@
-const ShoppingList = ["Milk", "Eggs", "Bread", "Butter"];
+const shoppingList = ["Milk", "Eggs", "Bread", "Butter"];
 function ShoppingList() {
   return (
     <ul>

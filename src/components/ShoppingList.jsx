@@ -1,8 +1,9 @@
-const shoppingList = ["Milk", "Eggs", "Bread", "Butter"];
+const shoppingList = ["Milk", "Eggs", "Bread", "Cheese", "Butter"];
+
 function ShoppingList() {
   return (
     <ul>
-      {shoppingList.map((item, index) => (
+      {shoppingList.map((item) => (
         <li 
         key={item}
         style={{
@@ -15,4 +16,5 @@ function ShoppingList() {
     </ul>
   );
 }
+
 export default ShoppingList;

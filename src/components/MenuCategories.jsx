@@ -1,6 +1,6 @@
 const menu = [
-  { category: "Fruits", items: ["Apples", "Bananas", "Oranges"] },
-  { category: "Vegetables", items: ["Carrots", "Spinach"] },
+  { category: "Fruits", items: ["Apple", "Banana", "Orange"] },
+  { category: "Vegetables", items: ["Carrot", "Spinach"] },
 ];
 
 function MenuCategories() {

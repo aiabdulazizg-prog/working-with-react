@@ -1,13 +1,12 @@
 .app {
-  max-width: 700px;
-  margin: 0 auto;
-  padding: 24px;
-  text-align: left;
-}
-
+max-width: 700px;
+margin: 0 auto;
+padding: 0 24px;
+text-align:left;
+} 
 .app h1 {
   text-align: center;
-  margin-bottom: 32px;  
+  margin-bottom: 32px;
 }
 
 .exercise {
@@ -16,11 +15,12 @@
   border: 1px solid #ddd;
   border-radius: 8px;
   padding: 16px 20px;
+  margin-bottom: 20px;
 }
 
 .exercise h2 {
   margin-top: 0;
-  margin-bottom: 8px;
+  padding-bottom: 8px;
   border-bottom: 2px solid #4a90d9;
   font-size: 1.2rem;
 }
